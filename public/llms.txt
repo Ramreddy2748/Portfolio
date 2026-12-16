@@ -1,0 +1,25 @@
+# Venkata Ramireddy Seelam
+
+> Software Engineer, Backend Systems & Applied AI. M.S. Software Engineering (Applied Data Intelligence), San José State University, Dec 2026, GPA 3.89. Open to full-time roles from Dec 2026. San Jose, CA.
+
+- Email: ramreddyseelam1@gmail.com
+- GitHub: https://github.com/Ramreddy2748
+- LinkedIn: https://www.linkedin.com/in/venkata-ramireddy/
+- Resume: /Venkata_Ramireddy_Seelam_Resume.pdf
+
+## Case studies
+
+- Debate-Based Multi-Agent Financial Risk (SJSU capstone, team of 4): 4 specialist agents, a weighted critic and a LangGraph debate score risk for 519 companies with a Policy A–H evidence trail in 1.75 s per verdict. FinBERT 0.860 macro F1 on unseen companies; LoRA lifted Qwen2.5-1.5B from Spearman ρ −0.05 to 0.775. Honest limit: end-to-end macro F1 0.322. Built: critic and debate, macro LoRA fine-tuning, FastAPI service, Risk Console. Code: https://github.com/Ramreddy2748/Multi-Agent-Debate-Financial-Risk-Analysis
+- Agentic RAG for Healthcare Accreditation: 40K+ pages; query routing, hybrid BM25 + BGE-M3 retrieval, two-stage reranking, answer validation; FastAPI on AWS.
+- Video-Transcript Search & Q&A Backend (upGrad): FastAPI services and an async job pipeline on Kubernetes/AWS at 10K+ requests/day and ~99.9% uptime; Elasticsearch/Kibana observability cut incident detection ~50%; ~30% higher learner engagement.
+- StreamTide: 660M+ records with Kafka and PySpark on AWS EMR; Bloom filter, DGIM and LSH from scratch cut query latency 50%. Code: https://github.com/Ramreddy2748/Data228_project
+
+## Experience
+
+- upGrad, Software Engineer, Backend & Infrastructure (Aug 2023 – Nov 2024)
+- Darwinbox, Software Engineering Intern (Jan – Jul 2023)
+- SJSU Cloudathon 2026, Team Lead
+
+## Skills
+
+Python, Java, C++, TypeScript, SQL · LangGraph, LangChain, RAG, LLM evaluation, LoRA/QLoRA, PyTorch · FastAPI, Spring Boot, PostgreSQL, Redis · Spark, Kafka, Airflow · AWS, GCP, Docker, Kubernetes, CI/CD
