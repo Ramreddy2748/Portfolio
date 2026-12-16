@@ -9,7 +9,7 @@ export const profile = {
   email: 'ramreddyseelam1@gmail.com',
   github: 'https://github.com/Ramreddy2748',
   linkedin: 'https://www.linkedin.com/in/venkata-ramireddy/',
-  resume: '/Venkata_Ramireddy_Seelam_Resume.pdf',
+  resume: '/Venkata_Seelam_Resume.pdf',
 };
 
 export type Source = 'resume' | 'project' | 'experience' | 'skills' | 'education' | 'contact';
